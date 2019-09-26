@@ -31,3 +31,24 @@ $ memsource project show --project-id UbQFFyHtzWXXaJmpy1xfN3 -c uid -c id -c nam
 ```
 $ memsource project delete --project-id UbQFFyHtzWXXaJmpy1xfN3 
 ```
+## project create
+```
+$ memsource project create --name "Testing project 123" --target-langs ja ko --source-lang en
++--------------+------------------------------------+
+| Field        | Value                              |
++--------------+------------------------------------+ 
+| uid          | IW3RC2hw34Hu6hLEdl0ce2             |
+| internal_id  | 244                                |
+| id           | 14980976                           |
+| name         | Testing project 123                |
+| date_created | 2019-09-26 01:28:02+00:00          |
+| domain       | None                               |
+| sub_domain   | None                               |
+| owner        | {owner object}                     |
+| source_lang  | en                                 |
+| target_langs | ['ja', 'ko']                       |
+| references   | []                                 |
+| user_role    | ADMIN                              |
++--------------+------------------------------------+
+
+```
