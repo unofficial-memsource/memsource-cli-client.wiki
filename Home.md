@@ -12,8 +12,8 @@ Welcome to the memsource-cli-client wiki!
 - Delete jobs
 - List jobs in project
 - Get job
-- Create new project
-- Deletes a project
+- [Create new project](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Project#project-create)
+- [Deletes a project](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Project#project-delete)
 - [List projects](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Project#project-list)
 - [Get project](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Project#project-show)
 - Create new project from template
