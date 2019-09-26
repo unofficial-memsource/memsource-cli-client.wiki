@@ -1,11 +1,11 @@
 Welcome to the memsource-cli-client wiki!
 
 ## How To
-- Create analysis
+- [Create analysis](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Analysis#analyse-create)
 - Delete analysis
 - Create analyses by languages
-- List analyses by project
-- Get Analysis
+- [List analyses by project](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Analysis#analyse-project-list)
+- [Get Analysis](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Analysis#analyse-show)
 - [Login](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Auth#login)
 - [Who Am I](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Auth#whoami)
 - [Creates job in project](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Jobs#job-create)
