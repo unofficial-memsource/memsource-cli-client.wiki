@@ -50,5 +50,24 @@ $ memsource project create --name "Testing project 123" --target-langs ja ko --s
 | references   | []                                 |
 | user_role    | ADMIN                              |
 +--------------+------------------------------------+
-
+```
+## project template create
+```
+$ memsource project template create --name "Testing project 123" --template-id 159165
++--------------+---------------------------------+
+| Field        | Value                           |
++--------------+---------------------------------+
+| uid          | sJIpHtIiE0hgticXnbETq3          |
+| internal_id  | 245                             |
+| id           | 14980993                        |
+| name         | Testing project 123             |
+| date_created | 2019-09-26 01:37:52+00:00       |
+| domain       | None                            |
+| sub_domain   | None                            |
+| owner        | {owner object}                  |
+| source_lang  | en                              |
+| target_langs | ['ja']                          |
+| references   | []                              |
+| user_role    | None                            |
++--------------+---------------------------------+
 ```
