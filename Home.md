@@ -6,8 +6,8 @@ Welcome to the memsource-cli-client wiki!
 - Create analyses by languages
 - List analyses by project
 - Get Analysis
-- Login
-- Who am I
+- [Login](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Auth#login)
+- [Who Am I](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Auth#whoami)
 - Creates job in project
 - Delete jobs
 - List jobs in project
