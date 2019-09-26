@@ -11,3 +11,19 @@ $ memsource project list -c uid -c id -c name -c domain -c sub_domain -c source_
 +------------------------+----------+---------------------+--------+------------+-------------+--------------+------------+
 
 ```
+## project show
+```
+$ memsource project show --project-id UbQFFyHtzWXXaJmpy1xfN3 -c uid -c id -c name -c domain -c sub_domain -c source_lang -c target_langs -c references
++--------------+------------------------+
+| Field        | Value                  |
++--------------+------------------------+
+| uid          | UbQFFyHtzWXXaJmpy1xfN3 |
+| id           | 14964215               |
+| name         | new project            |
+| domain       | None                   |
+| sub_domain   | None                   |
+| source_lang  | en                     |
+| target_langs | ['ja', 'ko']           |
+| references   | []                     |
++--------------+------------------------+
+```
