@@ -27,3 +27,7 @@ $ memsource project show --project-id UbQFFyHtzWXXaJmpy1xfN3 -c uid -c id -c nam
 | references   | []                     |
 +--------------+------------------------+
 ```
+## project delete
+```
+$ memsource project delete --project-id UbQFFyHtzWXXaJmpy1xfN3 
+```
