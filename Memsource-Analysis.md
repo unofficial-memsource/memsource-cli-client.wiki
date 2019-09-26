@@ -34,3 +34,17 @@ $ memsource analyse project list --project-id sJIpHtIiE0hgticXnbETq3
 |          |             | 'test_file_a.md'}]                                              |          |            |                           |             |             |
 +----------+-------------+-----------------------------------------------------------------+----------+------------+---------------------------+-------------+-------------+
 ```
+## analyse delete
+```
+$ memsource analyse delete --analyse-id 22659484
+```
+## analyse analyse language create
+```
+$ memsource analyse language create --use-project-analysis-settings --jobs GjxhldVxYbFA2JN2MmOtr0 7WDDlxHOFj9R495tNTC7h2
++-----------+------------+-------------+---------------------------+------------------------+-----------------+
+| id        | analyse_id | action      | date_created              | project_uid            | project_name    |
++-----------+------------+-------------+---------------------------+------------------------+-----------------+
+| 321207291 | 22659561   | PRE_ANALYSE | 2019-09-26 02:18:42+00:00 | XnrRe6wQlPb0j235Y3h016 | Testing project |
+| 321207292 | 22659562   | PRE_ANALYSE | 2019-09-26 02:18:42+00:00 | XnrRe6wQlPb0j235Y3h016 | Testing project |
++-----------+------------+-------------+---------------------------+------------------------+-----------------+
+```
