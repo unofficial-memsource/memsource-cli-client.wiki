@@ -38,7 +38,7 @@ $ memsource analyse project list --project-id sJIpHtIiE0hgticXnbETq3
 ```
 $ memsource analyse delete --analyse-id 22659484
 ```
-## analyse analyse language create
+## analyse language create
 ```
 $ memsource analyse language create --use-project-analysis-settings --jobs GjxhldVxYbFA2JN2MmOtr0 7WDDlxHOFj9R495tNTC7h2
 +-----------+------------+-------------+---------------------------+------------------------+-----------------+
