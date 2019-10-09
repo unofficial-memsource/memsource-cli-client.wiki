@@ -52,3 +52,57 @@ $ memsource job show --project-id sJIpHtIiE0hgticXnbETq3 --job-id jCdLg0uumumSnW
 | original_file_directory |                                                                  |
 +-------------------------+------------------------------------------------------------------+
 ```
+## job file download (bilingual MXLF)
+```
+$ memsource job file download --type bilingual --project-id XnrRe6wQlPb0j235Y3h016 --job-id 7WDDlxHOFj9R495tNTC7h2 
++--------+-------------------------------+
+| Field  | Value                         |
++--------+-------------------------------+
+| type   | bilingual                     |
+| format | MXLF                          |
+| path   | /tmp/test_file-en-ja-T.mxliff |
++--------+-------------------------------+
+```
+## job file download (bilingual XLIFF)
+```
+$ memsource job file download --type bilingual --project-id XnrRe6wQlPb0j235Y3h016 --job-id 7WDDlxHOFj9R495tNTC7h2  --bilingual-format XLIFF
++--------+----------------------------+
+| Field  | Value                      |
++--------+----------------------------+
+| type   | bilingual                  |
+| format | XLIFF                      |
+| path   | /tmp/test_file-en-ja-T.xlf |
++--------+----------------------------+
+```
+## job file download (bilingual DOCX)
+```
+$ memsource job file download --type bilingual --project-id XnrRe6wQlPb0j235Y3h016 --job-id 7WDDlxHOFj9R495tNTC7h2  --bilingual-format DOCX
++--------+-----------------------------+
+| Field  | Value                       |
++--------+-----------------------------+
+| type   | bilingual                   |
+| format | DOCX                        |
+| path   | /tmp/test_file-en-ja-T.docx |
++--------+-----------------------------+
+```
+## job file download (target)
+```
+$ memsource job file download --type target --project-id XnrRe6wQlPb0j235Y3h016 --job-id 7WDDlxHOFj9R495tNTC7h2  --target-format ORIGINAL
++--------+---------------------------+
+| Field  | Value                     |
++--------+---------------------------+
+| type   | target                    |
+| format | ORIGINAL                  |
+| path   | /tmp/test_file-en-ja-C.md |
++--------+---------------------------+
+```
+## job file download (original)
+```
+$ memsource job file download --type original --project-id XnrRe6wQlPb0j235Y3h016 --job-id 7WDDlxHOFj9R495tNTC7h2  
++-------+-------------------+
+| Field | Value             |
++-------+-------------------+
+| type  | original          |
+| path  | /tmp/test_file.md |
++-------+-------------------+
+```
