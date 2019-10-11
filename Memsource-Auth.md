@@ -5,7 +5,7 @@ $ memsource auth login --user-name $MEMSOURCE_USERNAME --password "${MEMSOURCE_P
 | Field   | Value                                                                                                                                                                            |
 +---------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | user    | {"first_name": "Robin", "last_name": "Cernin", "user_name": "robincernin", "email": "r9n.developer@gmail.com", "role": "ADMIN", "id": "380294", "uid": "i0joEXVYjvh6821clw6Qm5"} |
-| token   | FzmAZQ5RK0ji13Bxpnc5K8iGxFw50gAblQ9d12Wck9il22Lm6FAUdxWoQjJpUwLkf                                                                                                                |
+| token   | [CENSORED]                                                                                                                |
 | expires | 2019-10-12 00:02:28+00:00                                                                                                                                                        |
 +---------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 ```
