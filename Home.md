@@ -23,8 +23,7 @@ Welcome to the memsource-cli-client wiki!
 ## Usage
 ```
 $ memsource --help
-usage: memsource [--version] [-v | -q] [--log-file LOG_FILE] [-h] [--debug]
-                 [--ms-username <auth-username>]
+usage: memsource [--version] [-v | -q] [--log-file LOG_FILE] [-h] [--debug] [--ms-username <auth-username>]
                  [--ms-password <auth-password>] [--ms-token <auth-token>]
 
 Unofficial Memsource CLI client
@@ -55,6 +54,7 @@ Commands:
   help           print detailed help for another command (cliff)
   job create     Creates job in project
   job delete     Delete jobs
+  job file download  Download job file
   job list       List jobs in project
   job show       Get job
   project create  Create new project
