@@ -24,6 +24,7 @@ Welcome to the memsource-cli-client wiki!
 - [Job file download (bilingual DOCX)](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Jobs#job-file-download-bilingual-docx)
 - [Job file download (target)](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Jobs#job-file-download-target)
 - [Job file download (original)](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Jobs#job-file-download-original)
+- [Job Translation pre-translate](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Translation)
 
 ## Usage
 ```
