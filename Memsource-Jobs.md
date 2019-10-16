@@ -52,9 +52,9 @@ $ memsource job show --project-id XnrRe6wQlPb0j235Y3h016 --job-id lqX0wn9yvKTN04
 | original_file_directory |                                                              |
 +-------------------------+--------------------------------------------------------------+
 ```
-## job file download (bilingual MXLF)
+## job download (bilingual MXLF)
 ```
-$ memsource job file download --type bilingual --project-id XnrRe6wQlPb0j235Y3h016 --job-id 7WDDlxHOFj9R495tNTC7h2 
+$ memsource job download --type bilingual --project-id XnrRe6wQlPb0j235Y3h016 --job-id 7WDDlxHOFj9R495tNTC7h2 
 +--------+-------------------------------+
 | Field  | Value                         |
 +--------+-------------------------------+
@@ -63,9 +63,9 @@ $ memsource job file download --type bilingual --project-id XnrRe6wQlPb0j235Y3h0
 | path   | /tmp/test_file-en-ja-T.mxliff |
 +--------+-------------------------------+
 ```
-## job file download (bilingual XLIFF)
+## job download (bilingual XLIFF)
 ```
-$ memsource job file download --type bilingual --project-id XnrRe6wQlPb0j235Y3h016 --job-id 7WDDlxHOFj9R495tNTC7h2  --bilingual-format XLIFF
+$ memsource job download --type bilingual --project-id XnrRe6wQlPb0j235Y3h016 --job-id 7WDDlxHOFj9R495tNTC7h2  --bilingual-format XLIFF
 +--------+----------------------------+
 | Field  | Value                      |
 +--------+----------------------------+
@@ -74,9 +74,9 @@ $ memsource job file download --type bilingual --project-id XnrRe6wQlPb0j235Y3h0
 | path   | /tmp/test_file-en-ja-T.xlf |
 +--------+----------------------------+
 ```
-## job file download (bilingual DOCX)
+## job download (bilingual DOCX)
 ```
-$ memsource job file download --type bilingual --project-id XnrRe6wQlPb0j235Y3h016 --job-id 7WDDlxHOFj9R495tNTC7h2  --bilingual-format DOCX
+$ memsource job download --type bilingual --project-id XnrRe6wQlPb0j235Y3h016 --job-id 7WDDlxHOFj9R495tNTC7h2  --bilingual-format DOCX
 +--------+-----------------------------+
 | Field  | Value                       |
 +--------+-----------------------------+
@@ -85,9 +85,9 @@ $ memsource job file download --type bilingual --project-id XnrRe6wQlPb0j235Y3h0
 | path   | /tmp/test_file-en-ja-T.docx |
 +--------+-----------------------------+
 ```
-## job file download (target)
+## job download (target)
 ```
-$ memsource job file download --type target --project-id XnrRe6wQlPb0j235Y3h016 --job-id 7WDDlxHOFj9R495tNTC7h2  --target-format ORIGINAL
+$ memsource job download --type target --project-id XnrRe6wQlPb0j235Y3h016 --job-id 7WDDlxHOFj9R495tNTC7h2  --target-format ORIGINAL
 +--------+---------------------------+
 | Field  | Value                     |
 +--------+---------------------------+
@@ -96,9 +96,9 @@ $ memsource job file download --type target --project-id XnrRe6wQlPb0j235Y3h016 
 | path   | /tmp/test_file-en-ja-C.md |
 +--------+---------------------------+
 ```
-## job file download (original)
+## job download (original)
 ```
-$ memsource job file download --type original --project-id XnrRe6wQlPb0j235Y3h016 --job-id 7WDDlxHOFj9R495tNTC7h2  
+$ memsource job download --type original --project-id XnrRe6wQlPb0j235Y3h016 --job-id 7WDDlxHOFj9R495tNTC7h2  
 +-------+-------------------+
 | Field | Value             |
 +-------+-------------------+
