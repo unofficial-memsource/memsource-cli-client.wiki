@@ -106,3 +106,8 @@ $ memsource job download --type original --project-id XnrRe6wQlPb0j235Y3h016 --j
 | path  | /tmp/test_file.md |
 +-------+-------------------+
 ```
+## job translations delete
+```
+$ memsource job translations delete --project-id 3Bozqg0bJ0DJN4UZ8yh91p WiZ2gQfZreo9ahEqNrWHm3
+Accepted request to delete all translations in project 3Bozqg0bJ0DJN4UZ8yh91p for jobs ['WiZ2gQfZreo9ahEqNrWHm3']
+```
