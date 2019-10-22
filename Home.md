@@ -25,13 +25,12 @@ Welcome to the memsource-cli-client wiki!
 - [Job file download (target)](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Jobs#job-file-download-target)
 - [Job file download (original)](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Jobs#job-file-download-original)
 - [Job Translation pre-translate](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Translation)
-- [Job Translations Delete](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Jobs#job-translations-delete)
+- [Job Translations delete](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Jobs#job-translations-delete)
 
 ## Usage
 ```
 $ memsource --help
-usage: memsource [--version] [-v | -q] [--log-file LOG_FILE] [-h] [--debug] [--ms-username <auth-username>]
-                 [--ms-password <auth-password>] [--ms-token <auth-token>]
+usage: memsource [--version] [-v | -q] [--log-file LOG_FILE] [-h] [--debug] [--ms-username <auth-username>] [--ms-password <auth-password>] [--ms-token <auth-token>]
 
 Unofficial Memsource CLI client
 
@@ -61,14 +60,16 @@ Commands:
   help           print detailed help for another command (cliff)
   job create     Creates job in project
   job delete     Delete jobs
-  job file download  Download job file
+  job download   Download job file
   job list       List jobs in project
   job show       Get job
+  job translations delete  Delete translations
   project create  Create new project
   project delete  Deletes a project
   project list   List projects
   project show   Get project
   project template create  Create new project from template
+  translation pre-translate  Pre-translate job
   user create    Create user
   user get       Get user
 ```
