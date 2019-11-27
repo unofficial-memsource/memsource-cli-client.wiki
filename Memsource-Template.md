@@ -1,3 +1,13 @@
+## template list 
+```
+$ memsource template list
++--------+--------------+-------------+-----------------+
+| id     | target_langs | source_lang | template_name   |
++--------+--------------+-------------+-----------------+
+| 159165 | ['ja']       | en          | projectTemplate |
++--------+--------------+-------------+-----------------+
+```
+
 ## template show
 ```
 $ memsource template show --project-template-id 159165
