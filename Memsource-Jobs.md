@@ -136,4 +136,12 @@ $ memsource job download --output output --project-id xjwi5RW1EEgKja5HGsZdD0 --j
 | format | ORIGINAL                                                                                                                                 |
 | path  | ['/var/home/rcernin/git/memsource-cli-client/output/a/a-en-ja-C.md', '/var/home/rcernin/git/memsource-cli-client/output/a/b-en-ja-C.md'] |
 +--------+------------------------------------------------------------------------------------------------------------------------------------------+
+$ memsource job download --project-id xjwi5RW1EEgKja5HGsZdD0 --output-dir output --job-id $(memsource job list --project-id xjwi5RW1EEgKja5HGsZdD0 -f value -c uid | tr '\n' ' ')
++--------+----------------------------------------------------------------------------------------------------------------------------------------------------+
+| Field  | Value                                                                                                                                              |
++--------+----------------------------------------------------------------------------------------------------------------------------------------------------+
+| type   | target                                                                                                                                             |
+| format | ORIGINAL                                                                                                                                           |
+| path   | ['/var/home/rcernin/git/memsource-cli-client/output_test/a/a-en-ja-C.md', '/var/home/rcernin/git/memsource-cli-client/output_test/a/b-en-ja-C.md'] |
++--------+----------------------------------------------------------------------------------------------------------------------------------------------------+
 ```
