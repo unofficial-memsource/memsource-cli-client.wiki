@@ -134,6 +134,6 @@ $ memsource job download --output output --project-id xjwi5RW1EEgKja5HGsZdD0 --j
 +--------+------------------------------------------------------------------------------------------------------------------------------------------+
 | type   | target                                                                                                                                   |
 | format | ORIGINAL                                                                                                                                 |
-| paths  | ['/var/home/rcernin/git/memsource-cli-client/output/a/a-en-ja-C.md', '/var/home/rcernin/git/memsource-cli-client/output/a/b-en-ja-C.md'] |
+| path  | ['/var/home/rcernin/git/memsource-cli-client/output/a/a-en-ja-C.md', '/var/home/rcernin/git/memsource-cli-client/output/a/b-en-ja-C.md'] |
 +--------+------------------------------------------------------------------------------------------------------------------------------------------+
 ```
