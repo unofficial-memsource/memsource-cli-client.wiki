@@ -113,7 +113,7 @@ Accepted request to delete all translations in project 3Bozqg0bJ0DJN4UZ8yh91p fo
 ```
 ## job download (multiple job_uids)
 ```
-$ memsource job download --type bilingual --bilingual-format XLIFF --output output --project-id xjwi5RW1EEgKja5HGsZdD0 --job-id OJLcW4M0txPm321hDKU8F8 QQ5h07BI4flzrG6CgIRwb1
+$ memsource job download --type bilingual --bilingual-format XLIFF --output-dir output --project-id xjwi5RW1EEgKja5HGsZdD0 --job-id OJLcW4M0txPm321hDKU8F8 QQ5h07BI4flzrG6CgIRwb1
 +--------+------------------------------------------------------------------------------------+
 | Field  | Value                                                                              |
 +--------+------------------------------------------------------------------------------------+
@@ -121,14 +121,14 @@ $ memsource job download --type bilingual --bilingual-format XLIFF --output outp
 | format | XLIFF                                                                              |
 | path   | ['/var/home/rcernin/git/memsource-cli-client/output/joined-P255-J4-5-en-ja-T.xlf'] |
 +--------+------------------------------------------------------------------------------------+
-$ memsource job download --type original --output output --project-id xjwi5RW1EEgKja5HGsZdD0 --job-id OJLcW4M0txPm321hDKU8F8 QQ5h07BI4flzrG6CgIRwb1
+$ memsource job download --type original --output-dir output --project-id xjwi5RW1EEgKja5HGsZdD0 --job-id OJLcW4M0txPm321hDKU8F8 QQ5h07BI4flzrG6CgIRwb1
 +-------+----------------------------------------------------------------------------------------------------------------------+
 | Field | Value                                                                                                                |
 +-------+----------------------------------------------------------------------------------------------------------------------+
 | type  | original                                                                                                             |
 | path  | ['/var/home/rcernin/git/memsource-cli-client/output/a.md', '/var/home/rcernin/git/memsource-cli-client/output/b.md'] |
 +-------+----------------------------------------------------------------------------------------------------------------------+
-$ memsource job download --output output --project-id xjwi5RW1EEgKja5HGsZdD0 --job-id OJLcW4M0txPm321hDKU8F8 QQ5h07BI4flzrG6CgIRwb1
+$ memsource job download --output-dir output --project-id xjwi5RW1EEgKja5HGsZdD0 --job-id OJLcW4M0txPm321hDKU8F8 QQ5h07BI4flzrG6CgIRwb1
 +--------+------------------------------------------------------------------------------------------------------------------------------------------+
 | Field  | Value                                                                                                                                    |
 +--------+------------------------------------------------------------------------------------------------------------------------------------------+
