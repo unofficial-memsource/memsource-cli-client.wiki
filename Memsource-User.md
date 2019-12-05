@@ -37,3 +37,14 @@ $ memsource user get --user-id 380294
 ```
 $ memsource user create --user-name <username> --first-name Test --last-name User --email testuser@example.com --timezone Europe/Prague --role ADMIN --password <password>
 ```
+
+
+$ memsource user list --user-name ljanda
+```
++-----------+------------+-----------+--------+----------------+--------------+----------------+--------+------+--------------+--------------+---------------+------------+---------------+-------+
+| user_name | first_name | last_name | id     | date_created   | date_deleted | email          | active | note | source_langs | target_langs | terminologist | created_by | timezone      | role  |
++-----------+------------+-----------+--------+----------------+--------------+----------------+--------+------+--------------+--------------+---------------+------------+---------------+-------+
+| ljanda    | Ludek      | Janda     | 275741 | 2018-06-19     | null         | ljanda@redhat. | True   |      | []           | []           | False         | ljanda     | Europe/Vienna | ADMIN |
+|           |            |           |        | 13:21:35+00:00 |              | com            |        |      |              |              |               |            |               |       |
++-----------+------------+-----------+--------+----------------+--------------+----------------+--------+------+--------------+--------------+---------------+------------+---------------+-------+
+```
