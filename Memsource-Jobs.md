@@ -8,6 +8,37 @@ $ memsource job create --filenames test_file.md test_file_a.md --target-langs ja
 | 0PWUkCiMCYRWnWGSGXbX42 | NEW    | 2019-10-11T02:45:27+0000 | test_file_a.md | ja           |
 +------------------------+--------+--------------------------+----------------+--------------+
 ```
+
+## job edit
+```
+$ memsource job edit --status EMAILED --providers USER=382403 --project-id HZ8v4GXvcOop4x0Lwej5c4 --job-id Tz9G900EUTzqxAbxWl1KBt
++-------------------------+---------------------------------------------------------------------------+
+| Field                   | Value                                                                     |
++-------------------------+---------------------------------------------------------------------------+
+| last_workflow_level     | 1                                                                         |
+| target_lang             | ja                                                                        |
+| uid                     | Tz9G900EUTzqxAbxWl1KBt                                                    |
+| work_unit               | None                                                                      |
+| workflow_step           | {"name": "Translation", "id": "225677", "order": 10, "workflow_level": 1} |
+| filename                | ja.po                                                                     |
+| date_due                | None                                                                      |
+| words_count             | 8                                                                         |
+| status                  | EMAILED                                                                   |
+| workflow_level          | 1                                                                         |
+| date_created            | 2019-12-05 12:33:40+00:00                                                 |
+| end_index               | 1                                                                         |
+| continuous_job_info     | None                                                                      |
+| source_lang             | en_us                                                                     |
+| continuous              | False                                                                     |
+| imported                | True                                                                      |
+| begin_index             | 0                                                                         |
+| project                 | {"name": "Test", "uid": "HZ8v4GXvcOop4x0Lwej5c4"}                         |
+| providers               | [{'id': '382403', 'type': 'USER'}]                                        |
+| original_file_directory |                                                                           |
+| is_parent_job_split     | False                                                                     |
++-------------------------+---------------------------------------------------------------------------+
+
+```
 ## job list
 ```
 $ memsource job list --project-id XnrRe6wQlPb0j235Y3h016
