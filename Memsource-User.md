@@ -41,7 +41,9 @@ $ memsource user create --user-name <username> --first-name Test --last-name Use
 ## user list
 ```
 $ memsource user list --user-name ljanda
+
 ```
+
 +-----------+------------+-----------+--------+----------------+--------------+----------------+--------+------+--------------+--------------+---------------+------------+---------------+-------+
 | user_name | first_name | last_name | id     | date_created   | date_deleted | email          | active | note | source_langs | target_langs | terminologist | created_by | timezone      | role  |
 +-----------+------------+-----------+--------+----------------+--------------+----------------+--------+------+--------------+--------------+---------------+------------+---------------+-------+
