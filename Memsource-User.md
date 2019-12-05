@@ -38,7 +38,8 @@ $ memsource user get --user-id 380294
 $ memsource user create --user-name <username> --first-name Test --last-name User --email testuser@example.com --timezone Europe/Prague --role ADMIN --password <password>
 ```
 
-
+## user list
+```
 $ memsource user list --user-name ljanda
 ```
 +-----------+------------+-----------+--------+----------------+--------------+----------------+--------+------+--------------+--------------+---------------+------------+---------------+-------+
