@@ -33,3 +33,8 @@ Welcome to the memsource-cli-client wiki!
 - [Job edit](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Jobs#job-edit)
 - [Jobs edit](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-Jobs#jobs-edit)
 - [User list](https://github.com/unofficial-memsource/memsource-cli-client/wiki/Memsource-User#user-list)
+- [Download Translation Memory](https://github.com/unofficial-memsource/memsource-cli-client/wiki/)
+- [Export Translation Memory](https://github.com/unofficial-memsource/memsource-cli-client/wiki/)  
+- [Import segments](https://github.com/unofficial-memsource/memsource-cli-client/wiki/)
+- [List Translation Memories](https://github.com/unofficial-memsource/memsource-cli-client/wiki/)
+- [Wildcard Search Translation Memory](https://github.com/unofficial-memsource/memsource-cli-client/wiki/)
