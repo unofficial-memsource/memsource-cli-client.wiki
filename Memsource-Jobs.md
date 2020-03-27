@@ -39,6 +39,24 @@ $ memsource job edit --status EMAILED --providers USER=382403 --project-id HZ8v4
 +-------------------------+---------------------------------------------------------------------------+
 
 ```
+## jobs edit
+$ memsource jobs edit --project-id Yh6jYmsPNLVW4JC9WlpCJ0 --status COMPLETED --jobs bbuEGzhDngaD3NqKIoG3r0 rr2Vykywuq8D6d10vHmFs2
++-------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Field | Value                                                                                                                                                                                                   |
++-------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| jobs  | [{'uid': 'bbuEGzhDngaD3NqKIoG3r0', 'status': 'COMPLETED', 'providers': [], 'target_lang': 'ja', 'workflow_level': 1, 'workflow_step': None, 'filename': 'test.md', 'date_due': None, 'date_created':    |
+|       | datetime.datetime(2020, 3, 27, 7, 10, 28, tzinfo=tzutc()), 'imported': True, 'job_assigned_email_template': None, 'notification_interval_in_minutes': -1, 'continuous': False}, {'uid':                 |
+|       | 'rr2Vykywuq8D6d10vHmFs2', 'status': 'COMPLETED', 'providers': [], 'target_lang': 'ja', 'workflow_level': 1, 'workflow_step': None, 'filename': 'test.md', 'date_due': None, 'date_created':             |
+|       | datetime.datetime(2020, 3, 27, 8, 26, 35, tzinfo=tzutc()), 'imported': True, 'job_assigned_email_template': None, 'notification_interval_in_minutes': -1, 'continuous': False}]                         |
++-------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+$ memsource job list --project-id Yh6jYmsPNLVW4JC9WlpCJ0
++------------------------+-----------+-----------+-------------+---------------+----------+----------+---------------------------+----------+------------+
+| uid                    | status    | providers | target_lang | workflow_step | filename | date_due | date_created              | imported | continuous |
++------------------------+-----------+-----------+-------------+---------------+----------+----------+---------------------------+----------+------------+
+| bbuEGzhDngaD3NqKIoG3r0 | COMPLETED | []        | ja          | None          | test.md  | null     | 2020-03-27 07:10:28+00:00 | True     | False      |
+| rr2Vykywuq8D6d10vHmFs2 | COMPLETED | []        | ja          | None          | test.md  | null     | 2020-03-27 08:26:35+00:00 | True     | False      |
++------------------------+-----------+-----------+-------------+---------------+----------+----------+---------------------------+----------+------------+
+```
 ## job list
 ```
 $ memsource job list --project-id XnrRe6wQlPb0j235Y3h016
