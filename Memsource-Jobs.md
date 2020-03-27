@@ -40,6 +40,7 @@ $ memsource job edit --status EMAILED --providers USER=382403 --project-id HZ8v4
 
 ```
 ## jobs edit
+```
 $ memsource jobs edit --project-id Yh6jYmsPNLVW4JC9WlpCJ0 --status COMPLETED --jobs bbuEGzhDngaD3NqKIoG3r0 rr2Vykywuq8D6d10vHmFs2
 +-------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Field | Value                                                                                                                                                                                                   |
