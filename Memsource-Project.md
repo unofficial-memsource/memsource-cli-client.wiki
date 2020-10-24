@@ -74,3 +74,7 @@ $ memsource project create --name "Testing project 123" --template-id 159165
 | user_role    | None                                                                                                                                                                             |
 +--------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 ```
+## project assign providers (from template)
+```
+$ memsource project assign providers --project-id "3orXpzS9VfHPdxLFIbxAA1" --template-id 159165
+```
