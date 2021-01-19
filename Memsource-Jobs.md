@@ -198,3 +198,13 @@ $ memsource job download --project-id xjwi5RW1EEgKja5HGsZdD0 --output-dir output
 | path   | ['/var/home/rcernin/git/memsource-cli-client/output_test/a/a-en-ja-C.md', '/var/home/rcernin/git/memsource-cli-client/output_test/a/b-en-ja-C.md'] |
 +--------+----------------------------------------------------------------------------------------------------------------------------------------------------+
 ```
+## job source update
+```
+memsource job source update --jobs tU133ovtNmjE04LKnw3lad --project-id 9iFwa1rk54RL3WWSi9hVf5 --filename test.md
++------------------+---------------+----------------------+-----------------------+----------+--------+-------------+----------------+---------------+
+| async_request_id | action        | date_created         | uid                   | filename | status | target_lang | workflow_level | workflow_step |
++------------------+---------------+----------------------+-----------------------+----------+--------+-------------+----------------+---------------+
+| 446083875        | UPDATE_SOURCE | 2021-01-19T06:36:56+ | tU133ovtNmjE04LKnw3la | test.md  | NEW    | ja          |              1 | None          |
+|                  |               | 0000                 | d                     |          |        |             |                |               |
++------------------+---------------+----------------------+-----------------------+----------+--------+-------------+----------------+---------------+
+```
